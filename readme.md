@@ -1,7 +1,5 @@
 <div align="center">
 
-# Building software that thinks, scales and ships.
-
 **AI Systems · Product Engineering · Cloud Infrastructure · Security**
 
 <br>
@@ -61,7 +59,21 @@ coffee      ● probably
 
 <br>
 
-## My stack
+## Engineering philosophy
+
+```text
+01  Understand the problem before choosing the tools.
+02  Keep solutions simple and easy to change.
+03  Build for reliability, security and maintainability.
+04  Make systems observable.
+05  Automate repeatable work.
+06  Use evidence to guide decisions.
+07  Ship in small steps and learn from feedback.
+```
+
+<br>
+
+## Stack
 
 <div align="center">
 
@@ -104,20 +116,6 @@ coffee      ● probably
 ![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=flat-square&logo=hackerone&logoColor=white)
 
 </div>
-
-<br>
-
-## Engineering philosophy
-
-```text
-01  Simple interfaces.
-02  Strong boundaries.
-03  Observable systems.
-04  Automate boring things.
-05  Measure before optimizing.
-06  Architecture should serve the product.
-07  AI is a component — not the architecture.
-```
 
 <br>
 
