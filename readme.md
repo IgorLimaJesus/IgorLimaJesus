@@ -2,7 +2,7 @@
 
 # Building software that thinks, scales and ships.
 
-**AI Systems · Product Engineering · Architecture · Infrastructure**
+**AI Systems · Product Engineering · Cloud Infrastructure · Security**
 
 <br>
 
@@ -31,6 +31,7 @@ My work sits mostly at the intersection of:
 - Product architecture
 - Backend engineering
 - Cloud infrastructure
+- Cybersecurity and bug bounty
 - Automation
 - Developer tooling
 
@@ -107,6 +108,8 @@ Rust, protocols, automation, AI tooling and ideas that probably started at 2 AM.
 ![Rust](https://img.shields.io/badge/Rust-202124?style=flat-square&logo=rust&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-EA4335?style=flat-square&logo=ruby&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-FBBC05?style=flat-square&logo=javascript&logoColor=202124)
+![Python](https://img.shields.io/badge/Python-4285F4?style=flat-square&logo=python&logoColor=white)
+![QML](https://img.shields.io/badge/QML-41CD52?style=flat-square&logo=qt&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-34A853?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Product
@@ -115,15 +118,27 @@ Rust, protocols, automation, AI tooling and ideas that probably started at 2 AM.
 ![Node.js](https://img.shields.io/badge/Node.js-34A853?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Rails](https://img.shields.io/badge/Rails-EA4335?style=flat-square&logo=rubyonrails&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4285F4?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-34A853?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-EA4335?style=flat-square&logo=redis&logoColor=white)
+![NoSQL](https://img.shields.io/badge/NoSQL-202124?style=flat-square)
 ![Supabase](https://img.shields.io/badge/Supabase-34A853?style=flat-square&logo=supabase&logoColor=white)
 
 ### Infrastructure
 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-FBBC05?style=flat-square&logo=cloudflare&logoColor=202124)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-4285F4?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-202124?style=flat-square&logo=linux&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-202124?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-4285F4?style=flat-square&logo=githubactions&logoColor=white)
+
+### Security
+
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-202124?style=flat-square&logo=owasp&logoColor=white)
+![Bug Bounty](https://img.shields.io/badge/Bug_Bounty-EA4335?style=flat-square)
+![HackerOne](https://img.shields.io/badge/HackerOne-494649?style=flat-square&logo=hackerone&logoColor=white)
 
 </div>
 
@@ -139,28 +154,6 @@ Rust, protocols, automation, AI tooling and ideas that probably started at 2 AM.
 05  Measure before optimizing.
 06  Architecture should serve the product.
 07  AI is a component — not the architecture.
-```
-
-<br>
-
-## `~/workspace`
-
-```bash
-$ ls
-
-ai-agents/
-distributed-systems/
-experiments/
-infrastructure/
-products/
-protocols/
-things-that-should-have-been-a-weekend-project/
-```
-
-```bash
-$ cat philosophy.txt
-
-Build → Measure → Break → Understand → Rebuild → Ship
 ```
 
 <br>
@@ -191,6 +184,8 @@ Workers
 Realtime systems  
 Event-driven architecture  
 Multi-tenancy  
+Cloud platforms<br>
+NoSQL databases
 
 </td>
 <td>
@@ -209,7 +204,6 @@ Linux
 
 **Product**
 
-Architecture  
 Developer Experience  
 Automation  
 SaaS  
@@ -217,46 +211,18 @@ Experimentation
 Shipping  
 
 </td>
+<td>
+
+**Security**
+
+Cybersecurity<br>
+Bug bounty<br>
+HackerOne<br>
+Application security
+
+</td>
 </tr>
 </table>
-
-<br>
-
-## Architecture > hype
-
-I like AI, but I'm even more interested in the systems around it.
-
-```mermaid
-flowchart LR
-    U["User"] --> E["Edge"]
-    E --> Q["Queue"]
-    E --> A["AI"]
-    A --> T["Tools"]
-    T --> D[("Data")]
-    Q --> W["Workers"]
-    W --> D
-    D --> A
-    A --> U
-```
-
-<sub>
-Good AI products are usually a combination of good models, good data and boring infrastructure that works.
-</sub>
-
-<br>
-
-## A tiny control panel
-
-| System | Status |
-|---|---|
-| `curiosity` | 🟢 online |
-| `building_things` | 🟢 online |
-| `breaking_things` | 🟢 online |
-| `fixing_what_i_broke` | 🟡 processing |
-| `meetings` | 🔴 rate limited |
-| `coffee` | 🟢 healthy |
-
-<br>
 
 <details>
 <summary><b>◉ Open developer console</b></summary>
